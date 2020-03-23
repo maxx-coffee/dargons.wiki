@@ -7,6 +7,7 @@ The outcome of this will not be to create a product that would be bought by user
 
 ## Features:
 * Ability for users to create accounts 
+* allow users to user their gmail account to login
 * allows users to create characters
 * allows users to be DM's or players
 * allows DM's to create game maps within the app
@@ -24,6 +25,7 @@ The outcome of this will not be to create a product that would be bought by user
 * chat
 * rolling dice
 * moving characters between the grid
+* allow users to user their gmail account to login
 
 
 
